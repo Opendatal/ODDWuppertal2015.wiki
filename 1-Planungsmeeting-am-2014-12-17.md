@@ -1,0 +1,1 @@
+Die Diskussion wurde moderiert und auf dem Whiteboard festgehalten. 
