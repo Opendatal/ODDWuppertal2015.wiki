@@ -10,4 +10,3 @@
 * Schwebebahn Guide
 * Fahrradschleichwege
 * Wuppertal 24 Stunden Live Visualisierung
-* Wuppertal Suchmaschine
