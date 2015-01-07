@@ -9,3 +9,5 @@
   - Bei Open Knowledge Foundation einreichen (Ok. Labs)
 * Schwebebahn Guide
 * Fahrradschleichwege
+* Wuppertal 24 Stunden Live Visualisierung
+* Wuppertal Suchmaschine
