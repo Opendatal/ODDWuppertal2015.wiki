@@ -1,5 +1,6 @@
 * Infrastruktur / Plattform überarbeiten
 * Talomat 2
+* Wuppertalsuchmaschine: tal.so
 * Eckpfeiler für Norbahntrasse-Projekt
 * Semantische Daten aus RIS
 * [[Wuppertal Ontologie für Smart Cities Initiative]]
