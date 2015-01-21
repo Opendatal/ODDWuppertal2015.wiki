@@ -10,3 +10,4 @@
 * Schwebebahn Guide
 * Fahrradschleichwege
 * Wuppertal 24 Stunden Live Visualisierung
+* [Fahrradzählen](http://www.fahrradstadtwuppertal.de/formular-zum-fahrradzaehlen/)
